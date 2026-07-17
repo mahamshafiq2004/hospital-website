@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* desktop */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            display: flex;
+        }
+
+        h1 {
+            color: brown;
+            font-family: sans-serif-italic;
+            text-align: center;
+        }
+
+        .card img {
+            width: 188px;
+            height: 188px;
+        }
+
+        .card {
+            width: 350px;
+            padding: 20px;
+            border: 2px solid black;
+            margin: 30px;
+        }
+
+        /* mobile  */
+        @media only screen and(max-width:600px) {
+            h1 {
+                font-size: 24px;
+                color: cyan;
+            }
+
+            .card {
+                width: 250px;
+            }
+
+            .card img {
+                width: 180px;
+            }
+
+            button {
+                background-color: aquamarine;
+                font: bold;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+
+        <h1>RESPONSIVE PAGE</h1>
+    </center>
+
+    <div class="card">
+
+        <img src="auduio/habiba/habiba.jpg" alt="">
+        <h2>NATURE OF BEAUTY LAKE</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, eaque, vel sit blanditiis amet
+            nulla minus veniam impedit nesciunt maxime in fuga vitae quae sed soluta ab rem, placeat illo?
+        </p>
+        <button>READ MORE</button>
+
+
+    </div>
+
+</body>
+
+
+</html>
